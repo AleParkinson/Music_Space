@@ -1,0 +1,372 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2B06267C-CDD3-49DA-A6FB-2847FE78D644}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Login</RootNamespace>
+    <AssemblyName>Login</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\BL\packages\BouncyCastle.Cryptography.2.4.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\BL\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ADMINISTRADOR\ADMINISTRADOR1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\ADMINISTRADOR1.Designer.cs">
+      <DependentUpon>ADMINISTRADOR1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\ASIGNARFLIAUSUARIO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\ASIGNARFLIAUSUARIO.Designer.cs">
+      <DependentUpon>ASIGNARFLIAUSUARIO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GESTIONFamilias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GESTIONFamilias.Designer.cs">
+      <DependentUpon>GESTIONFamilias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GESTIONPatente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GESTIONPatente.Designer.cs">
+      <DependentUpon>GESTIONPatente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GESTIONUSUARIOS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GESTIONUSUARIOS.Designer.cs">
+      <DependentUpon>GESTIONUSUARIOS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\ListarBitacora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\ListarBitacora.Designer.cs">
+      <DependentUpon>ListarBitacora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\NuevaFamilia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\NuevaFamilia.Designer.cs">
+      <DependentUpon>NuevaFamilia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\PATENTEFLIA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\PATENTEFLIA.Designer.cs">
+      <DependentUpon>PATENTEFLIA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GestPatente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\GestPatente.Designer.cs">
+      <DependentUpon>GestPatente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\QUITARFAMILIAUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMINISTRADOR\QUITARFAMILIAUsuario.Designer.cs">
+      <DependentUpon>QUITARFAMILIAUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="COORDINADOR\ContenidoCurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="COORDINADOR\ContenidoCurso.Designer.cs">
+      <DependentUpon>ContenidoCurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="COORDINADOR\COORDINADOR1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="COORDINADOR\COORDINADOR1.Designer.cs">
+      <DependentUpon>COORDINADOR1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="COORDINADOR\ListadosProfes1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="COORDINADOR\ListadosProfes1.Designer.cs">
+      <DependentUpon>ListadosProfes1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="COORDINADOR\NuevoContenido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="COORDINADOR\NuevoContenido.Designer.cs">
+      <DependentUpon>NuevoContenido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GENERAL\CambioContrasena.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GENERAL\CambioContrasena.Designer.cs">
+      <DependentUpon>CambioContrasena.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ESTUDIANTE\contenido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ESTUDIANTE\contenido.Designer.cs">
+      <DependentUpon>contenido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ESTUDIANTE\ESTUDIANTE1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ESTUDIANTE\ESTUDIANTE1.Designer.cs">
+      <DependentUpon>ESTUDIANTE1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ESTUDIANTE\EstudianteInscribirCurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ESTUDIANTE\EstudianteInscribirCurso.Designer.cs">
+      <DependentUpon>EstudianteInscribirCurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PROFESOR\Evaluaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROFESOR\Evaluaciones.Designer.cs">
+      <DependentUpon>Evaluaciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PROFESOR\Gestionar Material.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROFESOR\Gestionar Material.Designer.cs">
+      <DependentUpon>Gestionar Material.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GENERAL\Iniciar Sesion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GENERAL\Iniciar Sesion.Designer.cs">
+      <DependentUpon>Iniciar Sesion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PROFESOR\GestionEvaluacionescurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROFESOR\GestionEvaluacionescurso.Designer.cs">
+      <DependentUpon>GestionEvaluacionescurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PROFESOR\ListadoAlumnos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROFESOR\ListadoAlumnos.Designer.cs">
+      <DependentUpon>ListadoAlumnos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ESTUDIANTE\Material1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ESTUDIANTE\Material1.Designer.cs">
+      <DependentUpon>Material1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PROFESOR\NuevaEvaluacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROFESOR\NuevaEvaluacion.Designer.cs">
+      <DependentUpon>NuevaEvaluacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PROFESOR\NuevoMaterial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROFESOR\NuevoMaterial.Designer.cs">
+      <DependentUpon>NuevoMaterial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ESTUDIANTE\PagoCurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ESTUDIANTE\PagoCurso.Designer.cs">
+      <DependentUpon>PagoCurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="COORDINADOR\NuevoProfesorr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="COORDINADOR\NuevoProfesorr.Designer.cs">
+      <DependentUpon>NuevoProfesorr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PROFESOR\Profesor127.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROFESOR\Profesor127.Designer.cs">
+      <DependentUpon>Profesor127.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="GENERAL\RegenerarContrasena.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GENERAL\RegenerarContrasena.Designer.cs">
+      <DependentUpon>RegenerarContrasena.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GENERAL\Registrar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GENERAL\Registrar.Designer.cs">
+      <DependentUpon>Registrar.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ADMINISTRADOR\ADMINISTRADOR1.resx">
+      <DependentUpon>ADMINISTRADOR1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\ASIGNARFLIAUSUARIO.resx">
+      <DependentUpon>ASIGNARFLIAUSUARIO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\GESTIONFamilias.resx">
+      <DependentUpon>GESTIONFamilias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\GESTIONPatente.resx">
+      <DependentUpon>GESTIONPatente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\GESTIONUSUARIOS.resx">
+      <DependentUpon>GESTIONUSUARIOS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\GestPatente.resx">
+      <DependentUpon>GestPatente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\ListarBitacora.resx">
+      <DependentUpon>ListarBitacora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\NuevaFamilia.resx">
+      <DependentUpon>NuevaFamilia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\PATENTEFLIA.resx">
+      <DependentUpon>PATENTEFLIA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMINISTRADOR\QUITARFAMILIAUsuario.resx">
+      <DependentUpon>QUITARFAMILIAUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="COORDINADOR\ContenidoCurso.resx">
+      <DependentUpon>ContenidoCurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="COORDINADOR\COORDINADOR1.resx">
+      <DependentUpon>COORDINADOR1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="COORDINADOR\ListadosProfes1.resx">
+      <DependentUpon>ListadosProfes1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="COORDINADOR\NuevoContenido.resx">
+      <DependentUpon>NuevoContenido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GENERAL\CambioContrasena.resx">
+      <DependentUpon>CambioContrasena.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ESTUDIANTE\contenido.resx">
+      <DependentUpon>contenido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ESTUDIANTE\ESTUDIANTE1.resx">
+      <DependentUpon>ESTUDIANTE1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ESTUDIANTE\EstudianteInscribirCurso.resx">
+      <DependentUpon>EstudianteInscribirCurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PROFESOR\Evaluaciones.resx">
+      <DependentUpon>Evaluaciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PROFESOR\Gestionar Material.resx">
+      <DependentUpon>Gestionar Material.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GENERAL\Iniciar Sesion.resx">
+      <DependentUpon>Iniciar Sesion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PROFESOR\GestionEvaluacionescurso.resx">
+      <DependentUpon>GestionEvaluacionescurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PROFESOR\ListadoAlumnos.resx">
+      <DependentUpon>ListadoAlumnos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ESTUDIANTE\Material1.resx">
+      <DependentUpon>Material1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PROFESOR\NuevaEvaluacion.resx">
+      <DependentUpon>NuevaEvaluacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PROFESOR\NuevoMaterial.resx">
+      <DependentUpon>NuevoMaterial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ESTUDIANTE\PagoCurso.resx">
+      <DependentUpon>PagoCurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="COORDINADOR\NuevoProfesorr.resx">
+      <DependentUpon>NuevoProfesorr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PROFESOR\Profesor127.resx">
+      <DependentUpon>Profesor127.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="GENERAL\RegenerarContrasena.resx">
+      <DependentUpon>RegenerarContrasena.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GENERAL\Registrar.resx">
+      <DependentUpon>Registrar.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BE\BE.csproj">
+      <Project>{6bd5c4c0-dddc-4212-9813-4a6f43d8b79f}</Project>
+      <Name>BE</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL\BL.csproj">
+      <Project>{979cdac0-1eaf-4db3-9c2f-cf5003412d73}</Project>
+      <Name>BL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,140 @@
+Database Scripts
+CREATE TABLE Usuario (
+    idUsuario INT PRIMARY KEY,
+    nombre VARCHAR(50) NOT NULL,
+    apellido VARCHAR(50) NOT NULL,
+    direccion VARCHAR(50) NOT NULL,
+    fechaNac date NOT NULL,
+    correo VARCHAR(50) NOT NULL,
+    dni VARCHAR(50) NOT NULL,
+    contrasena VARCHAR(50) NOT NULL,
+);
+-- Tabla: Coordinador
+CREATE TABLE Coordinador (
+    idCoordinador INT PRIMARY KEY,
+    apellido VARCHAR(50),
+    nombre VARCHAR(50),
+    direccion VARCHAR(50),
+    telefono VARCHAR(20),
+    email VARCHAR(50)
+);
+
+-- Tabla: Curso
+CREATE TABLE Curso (
+    idCurso INT PRIMARY KEY,
+    nombre VARCHAR(50),
+    descripcion VARCHAR(100),
+    horas INT,
+    precio MONEY,
+    materiales INT
+);
+
+-- Tabla: Material
+CREATE TABLE Material (
+    idMaterial INT PRIMARY KEY,
+    descripcion VARCHAR(50),
+    nombre VARCHAR(50)
+);
+
+-- Tabla: Pago
+CREATE TABLE Pago (
+    idPago INT PRIMARY KEY,
+    fechaPago DATETIME,
+    monto MONEY,
+    idEstudiante INT,
+    idMetodoPago INT
+);
+
+-- Tabla: Evaluacion
+CREATE TABLE Evaluacion (
+    idEvaluacion INT PRIMARY KEY,
+    fecha DATETIME,
+    nota VARCHAR(4),
+    idProfesor INT,
+    idEstudiante INT
+);
+
+-- Tabla: Estudiante-Curso
+CREATE TABLE EstudianteCurso (
+    idEstudianteCurso INT PRIMARY KEY,
+    idEstudiante INT,
+    idCurso INT,
+    fechaInscripcion DATETIME
+);
+
+-- Tabla: Profesor-Curso
+CREATE TABLE ProfesorCurso (
+    idProfesorCurso INT PRIMARY KEY,
+    idProfesor INT,
+    idCurso INT
+);
+-- Tabla: Tema
+CREATE TABLE Tema (
+    idTema INT PRIMARY KEY,
+    descripcion VARCHAR(50),
+    nombre VARCHAR(50),
+    idCurso INT,
+    idCoordinador INT
+);
+
+CREATE TABLE Profesor (
+    id INT PRIMARY KEY,                              -- Clave primaria de la tabla Profesor
+    nombre VARCHAR(255),                            -- Nombre del profesor
+    especialidad VARCHAR(255),                      -- Especialidad del profesor
+    fechaContratacion DATETIME,                     -- Fecha de contratación del profesor
+    correo VARCHAR(255),                           -- Correo electrónico del profesor
+    direccion VARCHAR(255),                        -- Dirección del profesor
+    dni INT,                                        -- Documento Nacional de Identidad del profesor
+    edad VARCHAR(255),                             -- Edad del profesor
+    contrasena VARCHAR(255),                       -- Contraseña del profesor
+    FechaNac DATE                                  -- Fecha de nacimiento del profesor
+);
+
+
+
+CREATE TABLE Estudiante (
+    idEstudiante INT PRIMARY KEY,
+    nombreEstudiante VARCHAR(255),
+    numLegajoEstudiante VARCHAR(255),
+    apellidoEstudiante VARCHAR(255),
+    correoEstudiante VARCHAR(255),
+    direccionEstudiante VARCHAR(255),
+    dniEstudiante VARCHAR(255),
+    edadEstudiante INT,
+    contrasenaEstudiante VARCHAR(255)
+);
+CREATE TABLE Coordinador (
+    idCoordinador INT PRIMARY KEY,       -- Clave primaria de la tabla
+    experiencia VARCHAR(255),            -- Experiencia del coordinador
+    apellido VARCHAR(255),               -- Apellido del coordinador
+    correo VARCHAR(255),                 -- Correo electrónico del coordinador
+    direccion VARCHAR(255),              -- Dirección del coordinador
+    contrasena VARCHAR(255),             -- Contraseña del coordinador
+    dni INT,                             -- Documento Nacional de Identidad del coordinador
+    nombre VARCHAR(255),                 -- Nombre del coordinador
+    FechaNac DATE                        -- Fecha de nacimiento del coordinador
+);
+CREATE TABLE Profesor (
+    id INT PRIMARY KEY,                              -- Clave primaria de la tabla Profesor
+    nombre VARCHAR(255),                            -- Nombre del profesor
+    especialidad VARCHAR(255),                      -- Especialidad del profesor
+    fechaContratacion DATETIME,                     -- Fecha de contratación del profesor
+    correo VARCHAR(255),                           -- Correo electrónico del profesor
+    direccion VARCHAR(255),                        -- Dirección del profesor
+    dni INT,                                        -- Documento Nacional de Identidad del profesor
+    edad VARCHAR(255),                             -- Edad del profesor
+    contrasena VARCHAR(255),                       -- Contraseña del profesor
+    FechaNac DATE                                  -- Fecha de nacimiento del profesor
+);
+drop table Estudiante;
+CREATE TABLE Estudiante (
+    idEstudiante INT PRIMARY KEY,       -- Clave primaria de la tabla
+    nombre VARCHAR(255),                -- Nombre del estudiante
+    numLegajo VARCHAR(255),             -- Número de legajo del estudiante
+    apellido VARCHAR(255),              -- Apellido del estudiante
+    correo VARCHAR(255),                -- Correo electrónico del estudiante
+    direccion VARCHAR(255),             -- Dirección del estudiante
+    dni VARCHAR(255),                   -- Documento Nacional de Identidad del estudiante
+    FechaNac DATETIME,                 -- Fecha de nacimiento del estudiante
+    contrasena VARCHAR(255)            -- Contraseña del estudiante
+);
